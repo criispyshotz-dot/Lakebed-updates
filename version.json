@@ -1,7 +1,7 @@
 {
- "code": 11,
- "name": "0.11",
- "notes": "Sharper satellite photos and built-in updates.",
- "size": 316661,
- "sha256": "b129fab1381607663e3fa279e4a3927beb1ef75183126995a6ea2c96bcc77520"
+ "code": 12,
+ "name": "0.12",
+ "notes": "Roads, highway signs, city and street names on every map view.",
+ "size": 320757,
+ "sha256": "1276a86d1356122ea81b04c4485c12cb63da6ef0d2c27ac85b53e16220f3e4c8"
 }
