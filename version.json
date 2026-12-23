@@ -1,7 +1,7 @@
 {
- "code": 12,
- "name": "0.12",
- "notes": "Roads, highway signs, city and street names on every map view.",
- "size": 320757,
- "sha256": "1276a86d1356122ea81b04c4485c12cb63da6ef0d2c27ac85b53e16220f3e4c8"
+ "code": 13,
+ "name": "0.13",
+ "notes": "Much smoother dragging and zooming, in 2D and 3D.",
+ "size": 324916,
+ "sha256": "60715bfc3ff698c159646fae1025fab194d9fd90e1908cd8e23546a6f18e86ea"
 }
