@@ -1,7 +1,7 @@
 {
- "code": 13,
- "name": "0.13",
- "notes": "Much smoother dragging and zooming, in 2D and 3D.",
- "size": 324916,
- "sha256": "60715bfc3ff698c159646fae1025fab194d9fd90e1908cd8e23546a6f18e86ea"
+ "code": 14,
+ "name": "0.14",
+ "notes": "Navigation: routes on the water that keep you off land and shallows, boat launches with driving directions, and follow your trip back.",
+ "size": 337204,
+ "sha256": "b593477a22401f4d65d8bacfa9156528918b5f67480d53125c68b8845f801464"
 }
