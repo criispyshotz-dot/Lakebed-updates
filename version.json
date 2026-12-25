@@ -1,7 +1,7 @@
 {
- "code": 14,
- "name": "0.14",
- "notes": "Navigation: routes on the water that keep you off land and shallows, boat launches with driving directions, and follow your trip back.",
- "size": 337204,
- "sha256": "b593477a22401f4d65d8bacfa9156528918b5f67480d53125c68b8845f801464"
+ "code": 15,
+ "name": "0.15",
+ "notes": "Fixes lakes spilling over land. Shorelines and islands now come from the DNR's own outlines; keep the app open with signal for a minute so it can fetch them.",
+ "size": 341300,
+ "sha256": "13423ede1c6b361f51f759427ad9399f6dfe2f0dab055bcf33fbcb0b41c6540c"
 }
