@@ -1,7 +1,7 @@
 {
- "code": 15,
- "name": "0.15",
- "notes": "Fixes lakes spilling over land. Shorelines and islands now come from the DNR's own outlines; keep the app open with signal for a minute so it can fetch them.",
+ "code": 16,
+ "name": "0.16",
+ "notes": "Fixes the dark holes in the 3D map, and checks for updates whenever you come back to the app.",
  "size": 341300,
- "sha256": "13423ede1c6b361f51f759427ad9399f6dfe2f0dab055bcf33fbcb0b41c6540c"
+ "sha256": "12c3eef97e2f27734333aef3b57d4fe31909c9bbf26d8db980331e7287ad5a2e"
 }
