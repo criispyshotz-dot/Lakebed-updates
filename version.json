@@ -1,7 +1,7 @@
 {
- "code": 16,
- "name": "0.16",
- "notes": "Fixes the dark holes in the 3D map, and checks for updates whenever you come back to the app.",
- "size": 341300,
- "sha256": "12c3eef97e2f27734333aef3b57d4fe31909c9bbf26d8db980331e7287ad5a2e"
+ "code": 17,
+ "name": "0.17",
+ "notes": "Property lines: zoom in and tap any land to see if it is public or private and who owns it.",
+ "size": 345396,
+ "sha256": "bb50625574ef1773d5077f95fa6e7c8d9b3e2f3a86e732f3efbf6f2db8e62338"
 }
