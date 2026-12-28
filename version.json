@@ -1,7 +1,7 @@
 {
- "code": 18,
- "name": "0.18",
- "notes": "Tap private land to see the owner's mailing address too, where the county shares it.",
+ "code": 19,
+ "name": "0.19",
+ "notes": "The map now opens where you are. Tracking stays off until you tap the arrow.",
  "size": 345396,
- "sha256": "19d0600aae9281f084a7d112d614926ed2ae0a44fa4b6cc7bd92726dbd20a863"
+ "sha256": "9a2b1ea3d29f3987bafa64f9f241ff97c3c38fdfaa60bf5035ce9c43bc08bcb9"
 }
