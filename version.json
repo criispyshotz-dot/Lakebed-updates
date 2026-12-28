@@ -1,7 +1,7 @@
 {
- "code": 19,
- "name": "0.19",
- "notes": "The map now opens where you are. Tracking stays off until you tap the arrow.",
- "size": 345396,
- "sha256": "9a2b1ea3d29f3987bafa64f9f241ff97c3c38fdfaa60bf5035ce9c43bc08bcb9"
+ "code": 20,
+ "name": "0.20",
+ "notes": "Where to fish: suggested spots by fish and time of year, including early, mid and late ice. Look under Spots.",
+ "size": 353588,
+ "sha256": "e17f346855f01e309a5120254bb2592253e51866474b19f56c67a415b124594a"
 }
