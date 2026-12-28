@@ -1,7 +1,7 @@
 {
- "code": 17,
- "name": "0.17",
- "notes": "Property lines: zoom in and tap any land to see if it is public or private and who owns it.",
+ "code": 18,
+ "name": "0.18",
+ "notes": "Tap private land to see the owner's mailing address too, where the county shares it.",
  "size": 345396,
- "sha256": "bb50625574ef1773d5077f95fa6e7c8d9b3e2f3a86e732f3efbf6f2db8e62338"
+ "sha256": "19d0600aae9281f084a7d112d614926ed2ae0a44fa4b6cc7bd92726dbd20a863"
 }
