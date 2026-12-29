@@ -1,7 +1,7 @@
 {
- "code": 20,
- "name": "0.20",
- "notes": "Where to fish: suggested spots by fish and time of year, including early, mid and late ice. Look under Spots.",
+ "code": 21,
+ "name": "0.21",
+ "notes": "Fishing reports from resorts, guides and news, under Spots. Where to fish now leans on recent reports.",
  "size": 353588,
- "sha256": "e17f346855f01e309a5120254bb2592253e51866474b19f56c67a415b124594a"
+ "sha256": "6ea5fa2382fb0d26c41b6f5f7ff19c0ccbee8e6872281b0ef5950a985c0df3a8"
 }
