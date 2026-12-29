@@ -1,7 +1,7 @@
 {
- "code": 21,
- "name": "0.21",
- "notes": "Fishing reports from resorts, guides and news, under Spots. Where to fish now leans on recent reports.",
- "size": 353588,
- "sha256": "6ea5fa2382fb0d26c41b6f5f7ff19c0ccbee8e6872281b0ef5950a985c0df3a8"
+ "code": 22,
+ "name": "0.22",
+ "notes": "Upper Red Lake is on the map, with estimated depths and the state water line. Where to fish now checks the deepest basins too.",
+ "size": 357684,
+ "sha256": "4ff4555e237746287100df2a8df98e138ba88a30f17cf5e76fcc4151c72c746e"
 }
