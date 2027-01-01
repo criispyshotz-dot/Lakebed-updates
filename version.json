@@ -1,7 +1,7 @@
 {
- "code": 23,
- "name": "0.23",
- "notes": "Where to fish only lists fish the DNR has found in that lake. Lake trout no longer show up where they don't live.",
- "size": 357684,
- "sha256": "1cc11c1683a8b88c64414fceac80bbde269bee391464886516decaa6edcca130"
+ "code": 24,
+ "name": "0.24",
+ "notes": "DNR surveys: tap a lake, then DNR survey, to see the newest results and open the DNR page.",
+ "size": 361780,
+ "sha256": "2bb45b199f2b0bf1d0c05765516a87bcd8857d173a6748cfdad227d62a9ead09"
 }
