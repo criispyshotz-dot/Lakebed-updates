@@ -1,7 +1,7 @@
 {
- "code": 27,
- "name": "0.27",
- "notes": "Where to fish now gives you a plan: pick your launch and time of day to get nearby spots, distances, depths and local tips.",
- "size": 365876,
- "sha256": "bee282d0b9d7adad9675e5e21fd8df3749ce787b4d3758273673cfb9cc00f8b4"
+ "code": 28,
+ "name": "0.28",
+ "notes": "Fishing spots now change with the time of day, and 11 more lakes have local tips.",
+ "size": 369972,
+ "sha256": "6908ce477613b36753e59256458681f875cd71e5e42592d33932075a043f3f4d"
 }

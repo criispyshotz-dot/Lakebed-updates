@@ -224,6 +224,11 @@
      "ft": [
       16,
       24
+     ],
+     "tod": [
+      "dawn",
+      "dusk",
+      "night"
      ]
     },
     {
@@ -233,12 +238,35 @@
      "sp": [
       "WAE"
      ],
-     "say": "A dead stick with a fathead beat spoons, late in the evening in 15 to 22 ft. The week before, low light was best in 14 to 24 ft.",
+     "say": "A dead stick with a fathead beat spoons, late in the evening in 15 to 22 ft.",
      "src": "https://thedrummer.com/fishing",
      "ft": [
       15,
       22
+     ],
+     "tod": [
+      "dusk",
+      "night"
      ]
+    },
+    {
+     "by": "The Drummer",
+     "date": "February 2022",
+     "say": "Walleyes in low light, in 14 to 24 ft.",
+     "src": "https://thedrummer.com/fishing",
+     "sp": [
+      "WAE"
+     ],
+     "ft": [
+      14,
+      24
+     ],
+     "tod": [
+      "dawn",
+      "dusk",
+      "night"
+     ],
+     "when": "ice"
     },
     {
      "by": "The Drummer",
@@ -248,7 +276,14 @@
       "WAE"
      ],
      "say": "A few walleyes at night in 20 to 25 ft.",
-     "src": "https://thedrummer.com/drummer/outdoor-adventures/wright-county-area-fishing-hunting-report-2521"
+     "src": "https://thedrummer.com/drummer/outdoor-adventures/wright-county-area-fishing-hunting-report-2521",
+     "ft": [
+      20,
+      25
+     ],
+     "tod": [
+      "night"
+     ]
     },
     {
      "by": "Angler on FishingMinnesota",
@@ -276,6 +311,730 @@
      ],
      "say": "Walleyes around midnight in about 18 ft, on a sandy break in the middle of the lake.",
      "src": "https://fishingminnesota.com/forums/topic/132376-death-to-buffalo-lake/"
+    },
+    {
+     "by": "Angler on FishingMinnesota",
+     "date": "about 2012",
+     "say": "One group fished 13 to 15 ft, and the bite turned on once the sun hit the trees.",
+     "src": "https://fishingminnesota.com/forums/topic/177232-buffalo-lake-walleyes/",
+     "sp": [
+      "WAE"
+     ],
+     "when": "ice"
+    }
+   ]
+  },
+  {
+   "dow": "86005300",
+   "name": "Lake Pulaski",
+   "warn": [
+    {
+     "when": "ice",
+     "say": "In January 2025, anglers said this lake freezes unevenly, and a sign at the city landing warned of thin ice.",
+     "src": "https://www.in-depthoutdoors.com/community/forums/topic/lake-pulaski-near-buffalo/"
+    }
+   ],
+   "notes": [
+    {
+     "by": "Angler on In-Depth Outdoors",
+     "date": "January 2025",
+     "say": "The water is very clear, so the walleye bite is well after dark. Plenty of walleyes, but hard to fool.",
+     "src": "https://www.in-depthoutdoors.com/community/forums/topic/lake-pulaski-near-buffalo/",
+     "sp": [
+      "WAE"
+     ],
+     "when": "ice"
+    },
+    {
+     "by": "Omnia Fishing",
+     "date": "2024",
+     "say": "Work live bait slowly around deep humps in 25 to 30 ft, with deeper water close by.",
+     "src": "https://www.omniafishing.com/w/lake-pulaski-fishing-reports/fishing-patterns",
+     "sp": [
+      "WAE"
+     ],
+     "ft": [
+      25,
+      30
+     ],
+     "when": "ice"
+    },
+    {
+     "by": "Angler on FishingMinnesota",
+     "date": "about 2007",
+     "say": "Crappies were good from 8 to 9 p.m. on Little Pulaski. Pike bit during the day.",
+     "src": "https://fishingminnesota.com/forums/topic/89984-ice-fish-pulaski/",
+     "sp": [
+      "CRP",
+      "NOP"
+     ],
+     "when": "ice"
+    },
+    {
+     "by": "Angler on FishingMinnesota",
+     "date": "September 2025",
+     "say": "The city park pier is a good evening spot for walleyes and crappies moving shallow at dusk.",
+     "src": "https://fishingminnesota.com/forums/topic/221572-weekly-outlook-annandalebuffalohutchinson-area-fishing-report/",
+     "sp": [
+      "WAE",
+      "CRP"
+     ],
+     "when": "open"
+    }
+   ]
+  },
+  {
+   "dow": "86025200",
+   "name": "Clearwater Lake",
+   "warn": [
+    {
+     "when": "ice",
+     "say": "An angler said this lake is known for currents and ice that varies in thickness, with sections that freeze late.",
+     "src": "https://fishingminnesota.com/forums/topic/149141-clearwater-lake-fishing-reports-info-annandale/"
+    }
+   ],
+   "notes": [
+    {
+     "by": "The Drummer",
+     "date": "February 2022",
+     "say": "Dead sticks and fatheads did better than spoons for walleyes, late evening in 15 to 22 ft.",
+     "src": "https://thedrummer.com/fishing",
+     "sp": [
+      "WAE"
+     ],
+     "ft": [
+      15,
+      22
+     ],
+     "tod": [
+      "dusk",
+      "night"
+     ],
+     "when": "ice"
+    },
+    {
+     "by": "The Drummer",
+     "date": "February 2022",
+     "say": "A few walleyes in low light, in 14 to 24 ft.",
+     "src": "https://thedrummer.com/fishing",
+     "sp": [
+      "WAE"
+     ],
+     "ft": [
+      14,
+      24
+     ],
+     "tod": [
+      "dawn",
+      "dusk",
+      "night"
+     ],
+     "when": "ice"
+    },
+    {
+     "by": "The Drummer",
+     "date": "March 2022",
+     "say": "Crappies in the evening and sunfish earlier in the day, both in 10 to 15 ft.",
+     "src": "https://thedrummer.com/annandale",
+     "sp": [
+      "CRP"
+     ],
+     "ft": [
+      10,
+      15
+     ],
+     "tod": [
+      "dusk"
+     ],
+     "when": "ice",
+     "se": [
+      "late"
+     ]
+    },
+    {
+     "by": "The Drummer",
+     "date": "March 2022",
+     "say": "Sunfish earlier in the day, in 10 to 15 ft.",
+     "src": "https://thedrummer.com/annandale",
+     "sp": [
+      "BLG"
+     ],
+     "ft": [
+      10,
+      15
+     ],
+     "tod": [
+      "dawn",
+      "day"
+     ],
+     "when": "ice",
+     "se": [
+      "late"
+     ]
+    },
+    {
+     "by": "FishingMinnesota report",
+     "date": "September 2025",
+     "say": "Walleyes in 18 to 24 ft along the mid-lake saddle near the narrows. Jigging Raps worked at midday, and crawlers at first light.",
+     "src": "https://fishingminnesota.com/forums/topic/221541-clearwater-lake-fishing-report/",
+     "sp": [
+      "WAE"
+     ],
+     "ft": [
+      18,
+      24
+     ],
+     "tod": [
+      "dawn",
+      "day"
+     ],
+     "when": "open",
+     "se": [
+      "summer",
+      "fall"
+     ]
+    }
+   ]
+  },
+  {
+   "dow": "86027900",
+   "name": "West Lake Sylvia",
+   "warn": [],
+   "notes": [
+    {
+     "by": "The Drummer",
+     "date": "February 2022",
+     "say": "Lake Sylvia: dead sticks and fatheads did better than spoons for walleyes, late evening in 15 to 22 ft.",
+     "src": "https://thedrummer.com/fishing",
+     "sp": [
+      "WAE"
+     ],
+     "ft": [
+      15,
+      22
+     ],
+     "tod": [
+      "dusk",
+      "night"
+     ],
+     "when": "ice"
+    },
+    {
+     "by": "The Drummer",
+     "date": "February 2022",
+     "say": "Lake Sylvia: a few walleyes in low light, in 14 to 24 ft.",
+     "src": "https://thedrummer.com/fishing",
+     "sp": [
+      "WAE"
+     ],
+     "ft": [
+      14,
+      24
+     ],
+     "tod": [
+      "dawn",
+      "dusk",
+      "night"
+     ],
+     "when": "ice"
+    }
+   ]
+  },
+  {
+   "dow": "86028900",
+   "name": "East Lake Sylvia",
+   "warn": [],
+   "notes": [
+    {
+     "by": "The Drummer",
+     "date": "February 2022",
+     "say": "Lake Sylvia: dead sticks and fatheads did better than spoons for walleyes, late evening in 15 to 22 ft.",
+     "src": "https://thedrummer.com/fishing",
+     "sp": [
+      "WAE"
+     ],
+     "ft": [
+      15,
+      22
+     ],
+     "tod": [
+      "dusk",
+      "night"
+     ],
+     "when": "ice"
+    },
+    {
+     "by": "The Drummer",
+     "date": "February 2022",
+     "say": "Lake Sylvia: a few walleyes in low light, in 14 to 24 ft.",
+     "src": "https://thedrummer.com/fishing",
+     "sp": [
+      "WAE"
+     ],
+     "ft": [
+      14,
+      24
+     ],
+     "tod": [
+      "dawn",
+      "dusk",
+      "night"
+     ],
+     "when": "ice"
+    }
+   ]
+  },
+  {
+   "dow": "86022700",
+   "name": "Cedar Lake",
+   "warn": [],
+   "notes": [
+    {
+     "by": "The Drummer",
+     "date": "February 2022",
+     "say": "A few walleyes in low light, in 14 to 24 ft.",
+     "src": "https://thedrummer.com/fishing",
+     "sp": [
+      "WAE"
+     ],
+     "ft": [
+      14,
+      24
+     ],
+     "tod": [
+      "dawn",
+      "dusk",
+      "night"
+     ],
+     "when": "ice"
+    },
+    {
+     "by": "The Drummer",
+     "date": "October 2020",
+     "say": "A few walleyes on minnows in 18 to 25 ft.",
+     "src": "https://thedrummer.com/annandale?page=7",
+     "sp": [
+      "WAE"
+     ],
+     "ft": [
+      18,
+      25
+     ],
+     "when": "open",
+     "se": [
+      "fall"
+     ]
+    }
+   ]
+  },
+  {
+   "dow": "10005900",
+   "name": "Lake Waconia",
+   "warn": [],
+   "notes": [
+    {
+     "by": "In Towne Marina",
+     "date": "January 2019",
+     "say": "Walleyes late in the evening or overnight, in 14 to 20 ft, away from crowds and noise.",
+     "src": "https://intownemarina.blogspot.com/2019/01/",
+     "sp": [
+      "WAE"
+     ],
+     "ft": [
+      14,
+      20
+     ],
+     "tod": [
+      "dusk",
+      "night"
+     ],
+     "when": "ice"
+    },
+    {
+     "by": "In Towne Marina",
+     "date": "January 2018",
+     "say": "Most walleyes came from 12 to 18 ft, near a quiet weed edge. Right around dark and overnight is best.",
+     "src": "https://intownemarina.blogspot.com/2018/01/in-towne-marina-lake-waconia-fishing.html",
+     "sp": [
+      "WAE"
+     ],
+     "ft": [
+      12,
+      18
+     ],
+     "tod": [
+      "dusk",
+      "night"
+     ],
+     "when": "ice"
+    },
+    {
+     "by": "In Towne Marina",
+     "date": "January 2019",
+     "say": "Sunfish by day in 11 to 14 ft around Waconia Bay, Center Reef, Pillsbury Reef and the Wagener's Bay weed line.",
+     "src": "https://intownemarina.blogspot.com/2019/01/",
+     "sp": [
+      "BLG"
+     ],
+     "ft": [
+      11,
+      14
+     ],
+     "tod": [
+      "dawn",
+      "day"
+     ],
+     "when": "ice"
+    },
+    {
+     "by": "In Towne Marina",
+     "date": "January 2019",
+     "say": "Crappies were best late afternoon into evening. Same places as the sunfish, or a bit deeper off the weeds in 15 to 17 ft.",
+     "src": "https://intownemarina.blogspot.com/2019/01/in-towne-marina-lake-waconia-fishing.html",
+     "sp": [
+      "CRP"
+     ],
+     "ft": [
+      15,
+      17
+     ],
+     "tod": [
+      "dusk"
+     ],
+     "when": "ice"
+    },
+    {
+     "by": "In Towne Marina",
+     "date": "August 2009",
+     "say": "Try walleyes off Keg's Reef and Red's Reef in 15 to 20 ft, in the evening or early morning.",
+     "src": "https://intownemarina.blogspot.com/2009/08/lake-waconia-fishing-report-8-12-09.html",
+     "sp": [
+      "WAE"
+     ],
+     "ft": [
+      15,
+      20
+     ],
+     "tod": [
+      "dawn",
+      "dusk"
+     ],
+     "when": "open",
+     "se": [
+      "summer"
+     ]
+    },
+    {
+     "by": "In Towne Marina",
+     "date": "August 2009",
+     "say": "Sunfish in 8 to 15 ft around Harm's Point, Center Reef and Waconia Bay.",
+     "src": "https://intownemarina.blogspot.com/2009/08/lake-waconia-fishing-report-8-12-09.html",
+     "sp": [
+      "BLG"
+     ],
+     "ft": [
+      8,
+      15
+     ],
+     "when": "open",
+     "se": [
+      "summer"
+     ]
+    },
+    {
+     "by": "In Towne Marina",
+     "date": "August 2009",
+     "say": "Crappies off the deeper edges of Keg's Reef and North Reef, as deep as 20 ft.",
+     "src": "https://intownemarina.blogspot.com/2009/08/lake-waconia-fishing-report-8-12-09.html",
+     "sp": [
+      "CRP"
+     ],
+     "when": "open"
+    }
+   ]
+  },
+  {
+   "dow": "27013300",
+   "name": "Lake Minnetonka",
+   "warn": [
+    {
+     "when": "ice",
+     "say": "Anglers have warned that ice here is not the same thickness from bay to bay, above all early in the season.",
+     "src": "https://www.in-depthoutdoors.com/community/forums/topic/best-bay-on-minnetonka-for-walleye/"
+    }
+   ],
+   "notes": [
+    {
+     "by": "Angler on FishingMinnesota",
+     "date": "about 2008",
+     "say": "It is rare to catch a walleye by day under the ice here. It is a dusk and night bite, and the timing changes a little from bay to bay.",
+     "src": "https://fishingminnesota.com/forums/topic/127434-minnetonka-ice-fishing/",
+     "sp": [
+      "WAE"
+     ],
+     "when": "ice"
+    },
+    {
+     "by": "Minnesota Fishing Co.",
+     "date": "February 2021",
+     "say": "Walleyes were slow. The evening bite was best, in a tight window from 4 to 5 p.m.",
+     "src": "https://www.mnfishingco.com/minnetonka-area",
+     "sp": [
+      "WAE"
+     ],
+     "when": "ice"
+    },
+    {
+     "by": "Lake Minnetonka report",
+     "date": "July 2026",
+     "say": "Walleyes at dawn or after sunset, on deeper breaks in 18 to 28 ft. Midday was slow.",
+     "src": "https://cdrewry.substack.com/p/lake-minnetonka-weekly-fishing-report-9a5",
+     "sp": [
+      "WAE"
+     ],
+     "ft": [
+      18,
+      28
+     ],
+     "tod": [
+      "dawn",
+      "dusk",
+      "night"
+     ],
+     "when": "open",
+     "se": [
+      "summer"
+     ]
+    },
+    {
+     "by": "Lake Minnetonka report",
+     "date": "July 2026",
+     "say": "Crappies were scattered, hanging over the deeper basins in the evening.",
+     "src": "https://cdrewry.substack.com/p/lake-minnetonka-weekly-fishing-report-9a5",
+     "sp": [
+      "CRP"
+     ],
+     "when": "open"
+    }
+   ]
+  },
+  {
+   "dow": "34007900",
+   "name": "Green Lake",
+   "warn": [],
+   "notes": [
+    {
+     "by": "Angler on FishingMinnesota",
+     "date": "about 2013",
+     "say": "For a night bite, set up shallower than 20 ft, and probably shallower than 15, where rocks mix with weeds near deep water.",
+     "src": "https://fishingminnesota.com/forums/topic/189177-green-lake-spicer-mn/",
+     "sp": [
+      "WAE"
+     ],
+     "ft": [
+      10,
+      19
+     ],
+     "tod": [
+      "dusk",
+      "night"
+     ],
+     "when": "ice"
+    },
+    {
+     "by": "Angler on FishingMinnesota",
+     "date": "about 2013",
+     "say": "Another angler was after walleyes in 27 ft and deeper.",
+     "src": "https://fishingminnesota.com/forums/topic/189177-green-lake-spicer-mn/",
+     "sp": [
+      "WAE"
+     ],
+     "when": "ice"
+    },
+    {
+     "by": "Angler on In-Depth Outdoors",
+     "date": "January 2015",
+     "say": "The night bite is strong here in winter. One night it was best from 1 to 4 a.m., with no dawn bite.",
+     "src": "https://www.in-depthoutdoors.com/community/forums/topic/green-lake-walleyes/",
+     "sp": [
+      "WAE"
+     ],
+     "when": "ice"
+    },
+    {
+     "by": "Angler on FishingMinnesota",
+     "date": "about 2015",
+     "say": "Best at sunrise and sunset. Walleyes showed in 32 ft by the castle flats, with crappies hanging over 28 to 30 ft.",
+     "src": "https://fishingminnesota.com/forums/topic/202448-green-lake-ice/",
+     "sp": [
+      "WAE",
+      "CRP"
+     ],
+     "when": "ice"
+    },
+    {
+     "by": "Angler on FishingMinnesota",
+     "date": "about 2012",
+     "say": "Go early or late, in about 10 ft or less.",
+     "src": "https://fishingminnesota.com/forums/topic/181688-green-lake-walleye/",
+     "sp": [
+      "WAE"
+     ],
+     "ft": [
+      6,
+      11
+     ],
+     "tod": [
+      "dawn",
+      "dusk",
+      "night"
+     ],
+     "when": "open"
+    },
+    {
+     "by": "Angler on FishingMinnesota",
+     "date": "about 2012",
+     "say": "By day it is harder. Look in 20 to 30 ft, on or just off structure.",
+     "src": "https://fishingminnesota.com/forums/topic/181688-green-lake-walleye/",
+     "sp": [
+      "WAE"
+     ],
+     "ft": [
+      20,
+      30
+     ],
+     "tod": [
+      "day"
+     ],
+     "when": "open"
+    }
+   ]
+  },
+  {
+   "dow": "11030500",
+   "name": "Gull Lake",
+   "warn": [
+    {
+     "when": "ice",
+     "say": "A local guide says ice on the west side, above all near the river, can be poor early in the season.",
+     "src": "https://brainerdfishingguide.com/tips-w42.html"
+    }
+   ],
+   "notes": [
+    {
+     "by": "Gull Lake ice house guide",
+     "date": "no date given",
+     "say": "Grassy Point, Cobbins and the Hayfield bar are good first-ice spots, in 12 to 20 ft. Walleyes go deeper on bright days.",
+     "src": "https://brainerdguide.com/ice_fishing/ice_tips1m.htm",
+     "sp": [
+      "WAE"
+     ],
+     "ft": [
+      12,
+      20
+     ],
+     "when": "ice"
+    },
+    {
+     "by": "Brainerd fishing guide",
+     "date": "no date given",
+     "say": "The evening walleye bite usually lasts less than 30 minutes, between about 3:30 and 4:30 p.m.",
+     "src": "https://brainerdfishingguide.com/tips-w42.html",
+     "sp": [
+      "WAE"
+     ],
+     "when": "ice"
+    },
+    {
+     "by": "FishingMinnesota report",
+     "date": "June 2025",
+     "say": "Walleyes early and late in 10 to 14 ft, along weedlines and drop-offs.",
+     "src": "https://fishingminnesota.com/forums/topic/221518-gull-lake-fishing-report-walleye",
+     "sp": [
+      "WAE"
+     ],
+     "ft": [
+      10,
+      14
+     ],
+     "tod": [
+      "dawn",
+      "dusk"
+     ],
+     "when": "open",
+     "se": [
+      "spring",
+      "summer"
+     ]
+    },
+    {
+     "by": "FishingMinnesota report",
+     "date": "June 2025",
+     "say": "Around midday they were deeper, 16 to 18 ft or more, just off the weeds or on mid-lake structure.",
+     "src": "https://fishingminnesota.com/forums/topic/221518-gull-lake-fishing-report-walleye",
+     "sp": [
+      "WAE"
+     ],
+     "ft": [
+      16,
+      20
+     ],
+     "tod": [
+      "day"
+     ],
+     "when": "open",
+     "se": [
+      "spring",
+      "summer"
+     ]
+    }
+   ]
+  },
+  {
+   "dow": "71014600",
+   "name": "Briggs Lake",
+   "warn": [],
+   "notes": [
+    {
+     "by": "Angler on Minnesota Outdoorsman",
+     "date": "about 2007",
+     "say": "Go out about 600 yards from the summer access, along the shore on your left. Look for 12 ft at early ice and 18 ft later on. It gets crowded.",
+     "src": "https://mnoutdoorsman.com/forums/index.php?topic=8707.0",
+     "when": "ice"
+    }
+   ]
+  },
+  {
+   "dow": "71005500",
+   "name": "Elk Lake (Zimmerman)",
+   "warn": [],
+   "notes": [
+    {
+     "by": "Angler on FishingMinnesota",
+     "date": "about 2004",
+     "say": "Crappies off each of the two points, in about 12 ft.",
+     "src": "https://fishingminnesota.com/forums/topic/42026-ice-on-elk-lake-in-zimmerman/",
+     "sp": [
+      "CRP"
+     ],
+     "when": "ice"
+    },
+    {
+     "by": "Angler on FishingMinnesota",
+     "date": "about 2004",
+     "say": "Walleyes in the first 2 to 3 weeks of ice, along the 12 to 15 ft channel that runs north to south.",
+     "src": "https://fishingminnesota.com/forums/topic/42026-ice-on-elk-lake-in-zimmerman/",
+     "sp": [
+      "WAE"
+     ],
+     "ft": [
+      12,
+      15
+     ],
+     "when": "ice",
+     "se": [
+      "early"
+     ]
     }
    ]
   }
