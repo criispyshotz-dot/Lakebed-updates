@@ -1,7 +1,7 @@
 {
- "code": 28,
- "name": "0.28",
- "notes": "Fishing spots now change with the time of day, and 11 more lakes have local tips.",
+ "code": 29,
+ "name": "0.29",
+ "notes": "Lakes the DNR never mapped for depth now show their shoreline, name and size.",
  "size": 369972,
- "sha256": "6908ce477613b36753e59256458681f875cd71e5e42592d33932075a043f3f4d"
+ "sha256": "4f8c08d6df443506888e44c62a6b3fc8f4aa825588068c25abbb95098f862eee"
 }
