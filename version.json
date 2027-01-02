@@ -1,7 +1,7 @@
 {
- "code": 24,
- "name": "0.24",
- "notes": "DNR surveys: tap a lake, then DNR survey, to see the newest results and open the DNR page.",
+ "code": 25,
+ "name": "0.25",
+ "notes": "New blue and white chart look with numbered 1 ft lines. Lakes with few DNR lines now show estimated depths in the middle.",
  "size": 361780,
- "sha256": "2bb45b199f2b0bf1d0c05765516a87bcd8857d173a6748cfdad227d62a9ead09"
+ "sha256": "55c4d42d718e7fa2fbc220168a60579f9a0b54236ecf5520d37108b14edeff99"
 }
