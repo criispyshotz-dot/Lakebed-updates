@@ -1,7 +1,7 @@
 {
- "code": 26,
- "name": "0.26",
- "notes": "Rainbow colors are back on every lake. Elk Lake near Clear Lake now has numbered contour lines.",
- "size": 361780,
- "sha256": "1d08ad50118bc5609c892c26d75e5f4a50e74aa762cfae151b42e6d753270c5f"
+ "code": 27,
+ "name": "0.27",
+ "notes": "Where to fish now gives you a plan: pick your launch and time of day to get nearby spots, distances, depths and local tips.",
+ "size": 365876,
+ "sha256": "bee282d0b9d7adad9675e5e21fd8df3749ce787b4d3758273673cfb9cc00f8b4"
 }

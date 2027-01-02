@@ -1,26 +1,283 @@
-{"v":1,"made":"2026-12-29","lakes":[
-{"dow":"48000200","name":"Mille Lacs Lake","lat":46.24,"lon":-93.64,
- "rule":{"text":"Walleye: keep 2, both longer than 17 inches, only 1 over 20 inches. Runs through Feb. 28, 2027.","by":"Outdoor News","src":"https://www.outdoornews.com/2026/11/23/minnesota-dnr-sets-two-walleye-limit-for-mille-lacs-this-winter/"},
- "fish":[
-  {"by":"Castles Resort","date":"2026-12-28","sp":["WAE"],"ft":[14,15],"say":"Walleyes on the first break in Isle Bay. Best from 7:15 to 9 a.m. and 3:45 to 5:30 p.m.","place":"Isle Bay","lat":46.155,"lon":-93.475,"mi":1.5,"src":"https://www.fishingmillelacs.com/ice-report/"},
-  {"by":"Castles Resort","date":"2026-12-28","sp":["YEP"],"say":"Jumbo perch along the bay weedlines, between the break and shore.","place":"Isle Bay","lat":46.155,"lon":-93.475,"mi":1.5,"src":"https://www.fishingmillelacs.com/ice-report/"},
-  {"by":"The Mille Lacs Angler","date":"2026-12-26","sp":["WAE","YEP"],"ft":[14,18],"say":"Best action for nice walleyes and perch.","src":"https://www.fishingmillelacs.com/ice-report/"},
-  {"by":"Beachside Resort","date":"2026-12-26","sp":["YEP","NOP","WAE"],"say":"Plenty of perch over 10 inches, some big pike and a couple of walleye limits, all in the morning.","src":"https://www.fishingmillelacs.com/ice-report/"}],
- "ice":[
-  {"by":"Castles Resort","date":"2026-12-28","say":"7 to 9 inches over most of Isle Bay, 4 to 6 toward the main lake.","src":"https://www.fishingmillelacs.com/ice-report/"},
-  {"by":"Garrison Sports","date":"2026-12-27","say":"3 to 3.5 inches of new ice in the bay. Closed.","src":"https://www.fishingmillelacs.com/ice-report/"},
-  {"by":"Hawthorne's Guide Service","date":"2026-12-27","say":"2.5 to 3 inches on the northeast side. The guide stayed off it.","src":"https://www.fishingmillelacs.com/ice-report/"}]},
-{"dow":"04003501","name":"Upper Red Lake","lat":48.13,"lon":-94.62,
- "note":"Only the east end is open to the public. The rest is Red Lake Nation water.",
- "rule":{"text":"Walleye: keep 4, only 1 longer than 17 inches. Runs through Feb. 28, 2027.","by":"Jeff Sundin","src":"https://www.jeffsundin.com/mn-fishing-regulations.html"},
- "fish":[
-  {"by":"Dick Beardsley, Bemidji Pioneer","date":"2026-12-23","sp":[],"ft":[8,8],"say":"Water depth around the resort areas. Stay on the marked trails.","src":"https://northwoodsconditions.com/ice/mn/beltrami/"},
-  {"by":"West Wind Resort","date":"2026-12-15","sp":["WAE"],"ft":[6,8],"say":"Walleyes feeding on shiners within about half a mile of the resort.","place":"Off West Wind","lat":48.16,"lon":-94.525,"mi":0.6,"src":"https://www.startribune.com/ice-fishing-season-arrives-finally-and-barely/601942336/"}],
- "ice":[
-  {"by":"Dick Beardsley, Bemidji Pioneer","date":"2026-12-23","say":"Up to 5 inches. Resorts were allowing foot travel only.","src":"https://northwoodsconditions.com/ice/mn/beltrami/"},
-  {"by":"JR's Corner Access","date":"2026-12-15","say":"Planned to open for walking out on Dec. 16. Call (320) 290-3838 for today's report.","src":"https://www.redlakeaccess.com/jr_report.htm"}]},
-{"dow":"11020301","name":"Leech Lake","lat":47.15,"lon":-94.4,"fish":[],
- "ice":[{"by":"Leech Lake Tourism","date":"2026-12-23","say":"Up to 7 inches in some small bays. The main lake froze about a week earlier, but Walker Bay was still mostly open.","src":"https://leechlake.org/leech-lake-fishing-report-december-23-2026-walker-mn-fishing/"}]},
-{"dow":"39000200","name":"Lake of the Woods","lat":48.88,"lon":-94.75,
- "fish":[{"by":"Lake of the Woods Tourism","date":"2026-12-22","sp":["NOP","WAE","YEP"],"say":"Pike in the back bays on tip-ups and spears. Walleyes, saugers and perch coming from the main lake too.","src":"https://lakeofthewoodsmn.com/lake-of-the-woods-fishing-report/"}],
- "ice":[{"by":"Lake of the Woods Tourism","date":"2026-12-22","say":"Ice still building. No thickness given.","src":"https://lakeofthewoodsmn.com/lake-of-the-woods-fishing-report/"}]}]}
+{
+ "v": 2,
+ "made": "2026-12-29",
+ "lakes": [
+  {
+   "dow": "48000200",
+   "name": "Mille Lacs Lake",
+   "lat": 46.24,
+   "lon": -93.64,
+   "rule": {
+    "text": "Walleye: keep 2, both longer than 17 inches, only 1 over 20 inches. Runs through Feb. 28, 2027.",
+    "by": "Outdoor News",
+    "src": "https://www.outdoornews.com/2026/11/23/minnesota-dnr-sets-two-walleye-limit-for-mille-lacs-this-winter/"
+   },
+   "fish": [
+    {
+     "by": "Castles Resort",
+     "date": "2026-12-28",
+     "sp": [
+      "WAE"
+     ],
+     "ft": [
+      14,
+      15
+     ],
+     "say": "Walleyes on the first break in Isle Bay. Best from 7:15 to 9 a.m. and 3:45 to 5:30 p.m.",
+     "place": "Isle Bay",
+     "lat": 46.155,
+     "lon": -93.475,
+     "mi": 1.5,
+     "src": "https://www.fishingmillelacs.com/ice-report/"
+    },
+    {
+     "by": "Castles Resort",
+     "date": "2026-12-28",
+     "sp": [
+      "YEP"
+     ],
+     "say": "Jumbo perch along the bay weedlines, between the break and shore.",
+     "place": "Isle Bay",
+     "lat": 46.155,
+     "lon": -93.475,
+     "mi": 1.5,
+     "src": "https://www.fishingmillelacs.com/ice-report/"
+    },
+    {
+     "by": "The Mille Lacs Angler",
+     "date": "2026-12-26",
+     "sp": [
+      "WAE",
+      "YEP"
+     ],
+     "ft": [
+      14,
+      18
+     ],
+     "say": "Best action for nice walleyes and perch.",
+     "src": "https://www.fishingmillelacs.com/ice-report/"
+    },
+    {
+     "by": "Beachside Resort",
+     "date": "2026-12-26",
+     "sp": [
+      "YEP",
+      "NOP",
+      "WAE"
+     ],
+     "say": "Plenty of perch over 10 inches, some big pike and a couple of walleye limits, all in the morning.",
+     "src": "https://www.fishingmillelacs.com/ice-report/"
+    }
+   ],
+   "ice": [
+    {
+     "by": "Castles Resort",
+     "date": "2026-12-28",
+     "say": "7 to 9 inches over most of Isle Bay, 4 to 6 toward the main lake.",
+     "src": "https://www.fishingmillelacs.com/ice-report/"
+    },
+    {
+     "by": "Garrison Sports",
+     "date": "2026-12-27",
+     "say": "3 to 3.5 inches of new ice in the bay. Closed.",
+     "src": "https://www.fishingmillelacs.com/ice-report/"
+    },
+    {
+     "by": "Hawthorne's Guide Service",
+     "date": "2026-12-27",
+     "say": "2.5 to 3 inches on the northeast side. The guide stayed off it.",
+     "src": "https://www.fishingmillelacs.com/ice-report/"
+    }
+   ]
+  },
+  {
+   "dow": "04003501",
+   "name": "Upper Red Lake",
+   "lat": 48.13,
+   "lon": -94.62,
+   "note": "Only the east end is open to the public. The rest is Red Lake Nation water.",
+   "rule": {
+    "text": "Walleye: keep 4, only 1 longer than 17 inches. Runs through Feb. 28, 2027.",
+    "by": "Jeff Sundin",
+    "src": "https://www.jeffsundin.com/mn-fishing-regulations.html"
+   },
+   "fish": [
+    {
+     "by": "Dick Beardsley, Bemidji Pioneer",
+     "date": "2026-12-23",
+     "sp": [],
+     "ft": [
+      8,
+      8
+     ],
+     "say": "Water depth around the resort areas. Stay on the marked trails.",
+     "src": "https://northwoodsconditions.com/ice/mn/beltrami/"
+    },
+    {
+     "by": "West Wind Resort",
+     "date": "2026-12-15",
+     "sp": [
+      "WAE"
+     ],
+     "ft": [
+      6,
+      8
+     ],
+     "say": "Walleyes feeding on shiners within about half a mile of the resort.",
+     "place": "Off West Wind",
+     "lat": 48.16,
+     "lon": -94.525,
+     "mi": 0.6,
+     "src": "https://www.startribune.com/ice-fishing-season-arrives-finally-and-barely/601942336/"
+    }
+   ],
+   "ice": [
+    {
+     "by": "Dick Beardsley, Bemidji Pioneer",
+     "date": "2026-12-23",
+     "say": "Up to 5 inches. Resorts were allowing foot travel only.",
+     "src": "https://northwoodsconditions.com/ice/mn/beltrami/"
+    },
+    {
+     "by": "JR's Corner Access",
+     "date": "2026-12-15",
+     "say": "Planned to open for walking out on Dec. 16. Call (320) 290-3838 for today's report.",
+     "src": "https://www.redlakeaccess.com/jr_report.htm"
+    }
+   ]
+  },
+  {
+   "dow": "11020301",
+   "name": "Leech Lake",
+   "lat": 47.15,
+   "lon": -94.4,
+   "fish": [],
+   "ice": [
+    {
+     "by": "Leech Lake Tourism",
+     "date": "2026-12-23",
+     "say": "Up to 7 inches in some small bays. The main lake froze about a week earlier, but Walker Bay was still mostly open.",
+     "src": "https://leechlake.org/leech-lake-fishing-report-december-23-2026-walker-mn-fishing/"
+    }
+   ]
+  },
+  {
+   "dow": "39000200",
+   "name": "Lake of the Woods",
+   "lat": 48.88,
+   "lon": -94.75,
+   "fish": [
+    {
+     "by": "Lake of the Woods Tourism",
+     "date": "2026-12-22",
+     "sp": [
+      "NOP",
+      "WAE",
+      "YEP"
+     ],
+     "say": "Pike in the back bays on tip-ups and spears. Walleyes, saugers and perch coming from the main lake too.",
+     "src": "https://lakeofthewoodsmn.com/lake-of-the-woods-fishing-report/"
+    }
+   ],
+   "ice": [
+    {
+     "by": "Lake of the Woods Tourism",
+     "date": "2026-12-22",
+     "say": "Ice still building. No thickness given.",
+     "src": "https://lakeofthewoodsmn.com/lake-of-the-woods-fishing-report/"
+    }
+   ]
+  }
+ ],
+ "tips": [
+  {
+   "dow": "86009000",
+   "name": "Buffalo Lake",
+   "warn": [
+    {
+     "ramp": "(S)",
+     "when": "ice",
+     "say": "Current by the culvert to Mink Lake can leave thin ice right at this access. Stay well away from the culvert.",
+     "src": "https://fishingminnesota.com/forums/topic/174235-quiet-lake-in-buffalo-area-canoe/"
+    }
+   ],
+   "notes": [
+    {
+     "by": "Angler on Fishidy",
+     "date": "no date given",
+     "sp": [
+      "WAE",
+      "CRP"
+     ],
+     "say": "Used to do well in the saddle between the sunken islands. Another angler there had luck early and late in the day.",
+     "src": "https://www.fishidy.com/map/us/minnesota/lake-buffalo"
+    },
+    {
+     "by": "The Drummer",
+     "date": "January 2021",
+     "when": "ice",
+     "sp": [
+      "WAE"
+     ],
+     "say": "Walleyes in low light, in 16 to 24 ft.",
+     "src": "https://thedrummer.com/drummer/outdoor-adventures/wright-county-area-fishing-hunting-report-1121",
+     "ft": [
+      16,
+      24
+     ]
+    },
+    {
+     "by": "The Drummer",
+     "date": "February 2022",
+     "when": "ice",
+     "sp": [
+      "WAE"
+     ],
+     "say": "A dead stick with a fathead beat spoons, late in the evening in 15 to 22 ft. The week before, low light was best in 14 to 24 ft.",
+     "src": "https://thedrummer.com/fishing",
+     "ft": [
+      15,
+      22
+     ]
+    },
+    {
+     "by": "The Drummer",
+     "date": "February 2021",
+     "when": "ice",
+     "sp": [
+      "WAE"
+     ],
+     "say": "A few walleyes at night in 20 to 25 ft.",
+     "src": "https://thedrummer.com/drummer/outdoor-adventures/wright-county-area-fishing-hunting-report-2521"
+    },
+    {
+     "by": "Angler on FishingMinnesota",
+     "date": "about 2014",
+     "when": "ice",
+     "say": "Best ice bites came from 9 to 10 a.m. and 11 to 12:30. Others suggested walking out from County Road 35 past the courthouse.",
+     "src": "https://fishingminnesota.com/forums/topic/202172-info-on-buffalo-lake/"
+    },
+    {
+     "by": "Angler on FishingMinnesota",
+     "date": "about 2012",
+     "when": "ice",
+     "sp": [
+      "WAE"
+     ],
+     "say": "Some walleyes came from 8 to 10 ft between 1 and 3 a.m. Others came from the deep flats in 20 to 22 ft.",
+     "src": "https://fishingminnesota.com/forums/topic/177232-buffalo-lake-walleyes/"
+    },
+    {
+     "by": "Angler on FishingMinnesota",
+     "date": "about 2009",
+     "when": "ice",
+     "sp": [
+      "WAE"
+     ],
+     "say": "Walleyes around midnight in about 18 ft, on a sandy break in the middle of the lake.",
+     "src": "https://fishingminnesota.com/forums/topic/132376-death-to-buffalo-lake/"
+    }
+   ]
+  }
+ ]
+}
