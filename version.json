@@ -1,7 +1,7 @@
 {
- "code": 25,
- "name": "0.25",
- "notes": "New blue and white chart look with numbered 1 ft lines. Lakes with few DNR lines now show estimated depths in the middle.",
+ "code": 26,
+ "name": "0.26",
+ "notes": "Rainbow colors are back on every lake. Elk Lake near Clear Lake now has numbered contour lines.",
  "size": 361780,
- "sha256": "55c4d42d718e7fa2fbc220168a60579f9a0b54236ecf5520d37108b14edeff99"
+ "sha256": "1d08ad50118bc5609c892c26d75e5f4a50e74aa762cfae151b42e6d753270c5f"
 }
