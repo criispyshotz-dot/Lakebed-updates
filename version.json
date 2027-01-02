@@ -1,7 +1,7 @@
 {
- "code": 29,
- "name": "0.29",
- "notes": "Lakes the DNR never mapped for depth now show their shoreline, name and size.",
+ "code": 30,
+ "name": "0.30",
+ "notes": "Fixed fishing depths that came out too shallow. Each plan now says if its depths are a general pattern or from local tips.",
  "size": 369972,
- "sha256": "4f8c08d6df443506888e44c62a6b3fc8f4aa825588068c25abbb95098f862eee"
+ "sha256": "40c64193bf0162610725d1b09023c5b9042e0c5127cace5f4786293b359b1c8f"
 }

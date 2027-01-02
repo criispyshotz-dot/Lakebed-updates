@@ -270,6 +270,25 @@
     },
     {
      "by": "The Drummer",
+     "date": "February 2022",
+     "say": "Walleyes in low light, in 14 to 24 ft.",
+     "src": "https://thedrummer.com/fishing",
+     "sp": [
+      "WAE"
+     ],
+     "ft": [
+      14,
+      24
+     ],
+     "tod": [
+      "dawn",
+      "dusk",
+      "night"
+     ],
+     "when": "ice"
+    },
+    {
+     "by": "The Drummer",
      "date": "February 2021",
      "when": "ice",
      "sp": [
@@ -581,6 +600,71 @@
       "night"
      ],
      "when": "ice"
+    }
+   ]
+  },
+  {
+   "dow": "86027300",
+   "name": "French Lake",
+   "warn": [],
+   "notes": [
+    {
+     "by": "Minnesota DNR",
+     "date": "2025 survey",
+     "say": "The highest walleye catch on record here, over triple the survey before. They ran 11 to 26 inches and averaged 16. Pike and largemouth bass should be good too.",
+     "src": "https://files.dnr.state.mn.us/recreation/fishing/outlooks/ce-3.pdf",
+     "sp": [
+      "WAE",
+      "NOP",
+      "LMB"
+     ]
+    },
+    {
+     "by": "The Drummer",
+     "date": "February 2022",
+     "say": "Crappies and sunfish were very active in 10 to 15 ft.",
+     "src": "https://thedrummer.com/drummer/outdoor-adventures/wright-county-area-fishing-hunting-report-21822",
+     "sp": [
+      "CRP",
+      "BLG"
+     ],
+     "ft": [
+      10,
+      15
+     ],
+     "when": "ice",
+     "se": [
+      "mid",
+      "late"
+     ]
+    },
+    {
+     "by": "The Drummer",
+     "date": "March 2022",
+     "say": "Fish crappies in the evening and sunfish earlier in the day, both in 10 to 15 ft.",
+     "src": "https://thedrummer.com/annandale",
+     "sp": [
+      "CRP",
+      "BLG"
+     ],
+     "when": "ice",
+     "se": [
+      "late"
+     ]
+    },
+    {
+     "by": "The Drummer",
+     "date": "Late March 2022",
+     "say": "Sunfish and crappies had moved to 10 ft or less.",
+     "src": "https://thedrummer.com/annandale",
+     "sp": [
+      "CRP",
+      "BLG"
+     ],
+     "when": "ice",
+     "se": [
+      "late"
+     ]
     }
    ]
   },
